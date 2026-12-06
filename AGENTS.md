@@ -30,12 +30,14 @@ cd nafphp-agent-demo
 APP_ENV=dev php -S 127.0.0.1:8080 -t public
 ```
 
-The starter requires at least framework 0.2.12, form 0.2.4 and view 0.2.3. These versions
+The starter requires at least framework 0.2.17, form 0.2.4 and view 0.2.3. These versions
 provide HEAD/OPTIONS/405 handling, optional PDO in the core, CLI guards, composable response
 headers, safe form-memory defaults and assets with query strings or .mjs extensions.
+The root `post-autoload-dump` script prepares plugin declarations. Keep it when changing
+Composer scripts and rerun `composer dump-autoload` after installs that skipped scripts.
 Form includes `csrf()->token()` and checks every unsafe method. New installations work
 without a separate dependency update. In applications created from older starters, run
-`composer require 'naf/framework:^0.2.12' 'naf/form:^0.2.4' 'naf/view:^0.2.3' --with-all-dependencies`
+`composer require 'naf/framework:^0.2.17' 'naf/form:^0.2.4' 'naf/view:^0.2.3' --with-all-dependencies`
 to adopt these minimums. To test changes to the starter itself, copy the changed tree into a disposable
 host and run `composer install` followed by `composer test`; `create-project` alone only tests
 the published starter. Release dependencies before updating the starter's lock file, and

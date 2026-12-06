@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a7693132877ab06318fd2a0990e31b55",
+    "content-hash": "186eba0242f06eea5d66fb0664f18b98",
     "packages": [
         {
             "name": "naf/form",
-            "version": "v0.2.4",
+            "version": "v0.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nafphp/form.git",
-                "reference": "c146715d1f6fe00c1987e1bfb34c0ba19bee9a02"
+                "reference": "53499b60c4bb9f2441e1486af2e18629b18ad6f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nafphp/form/zipball/c146715d1f6fe00c1987e1bfb34c0ba19bee9a02",
-                "reference": "c146715d1f6fe00c1987e1bfb34c0ba19bee9a02",
+                "url": "https://api.github.com/repos/nafphp/form/zipball/53499b60c4bb9f2441e1486af2e18629b18ad6f0",
+                "reference": "53499b60c4bb9f2441e1486af2e18629b18ad6f0",
                 "shasum": ""
             },
             "require": {
@@ -50,22 +50,22 @@
             "description": "NAF Form Plugin to make form handling easier.",
             "support": {
                 "issues": "https://github.com/nafphp/form/issues",
-                "source": "https://github.com/nafphp/form/tree/v0.2.4"
+                "source": "https://github.com/nafphp/form/tree/v0.2.5"
             },
-            "time": "2026-10-10T13:56:03+00:00"
+            "time": "2026-12-06T10:15:54+00:00"
         },
         {
             "name": "naf/framework",
-            "version": "v0.2.12",
+            "version": "v0.2.17",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nafphp/framework.git",
-                "reference": "4c8dc4e4141a81f544021415cdef381c2dc961e6"
+                "reference": "bda7aef899278de975bf50725b3f1876b001dfc2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nafphp/framework/zipball/4c8dc4e4141a81f544021415cdef381c2dc961e6",
-                "reference": "4c8dc4e4141a81f544021415cdef381c2dc961e6",
+                "url": "https://api.github.com/repos/nafphp/framework/zipball/bda7aef899278de975bf50725b3f1876b001dfc2",
+                "reference": "bda7aef899278de975bf50725b3f1876b001dfc2",
                 "shasum": ""
             },
             "require": {
@@ -106,22 +106,22 @@
             "description": "NAF - the ultra-light, functional PHP framework for fast microservices and APIs.",
             "support": {
                 "issues": "https://github.com/nafphp/framework/issues",
-                "source": "https://github.com/nafphp/framework/tree/v0.2.12"
+                "source": "https://github.com/nafphp/framework/tree/v0.2.17"
             },
-            "time": "2026-10-14T21:40:45+00:00"
+            "time": "2026-12-06T20:37:21+00:00"
         },
         {
             "name": "naf/session",
-            "version": "v0.2.3",
+            "version": "v0.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nafphp/session.git",
-                "reference": "9f6caaa969d8c85fbd4eb3b5d17e55dd32c9f959"
+                "reference": "9f88b102ab13d15aabc7adff81a430718724d01a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nafphp/session/zipball/9f6caaa969d8c85fbd4eb3b5d17e55dd32c9f959",
-                "reference": "9f6caaa969d8c85fbd4eb3b5d17e55dd32c9f959",
+                "url": "https://api.github.com/repos/nafphp/session/zipball/9f88b102ab13d15aabc7adff81a430718724d01a",
+                "reference": "9f88b102ab13d15aabc7adff81a430718724d01a",
                 "shasum": ""
             },
             "require": {
@@ -165,26 +165,26 @@
             "description": "NAF Session Plugin for storing data across requests.",
             "support": {
                 "issues": "https://github.com/nafphp/session/issues",
-                "source": "https://github.com/nafphp/session/tree/v0.2.3"
+                "source": "https://github.com/nafphp/session/tree/v0.2.4"
             },
-            "time": "2026-09-22T21:11:35+00:00"
+            "time": "2026-10-24T11:49:06+00:00"
         },
         {
             "name": "naf/view",
-            "version": "v0.2.3",
+            "version": "v0.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nafphp/view.git",
-                "reference": "e324f4dce8e6dd7e10370568c1cfcc8923a2efc0"
+                "reference": "29766bcaf5b12b31089cd71251f1d4d148614c4d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nafphp/view/zipball/e324f4dce8e6dd7e10370568c1cfcc8923a2efc0",
-                "reference": "e324f4dce8e6dd7e10370568c1cfcc8923a2efc0",
+                "url": "https://api.github.com/repos/nafphp/view/zipball/29766bcaf5b12b31089cd71251f1d4d148614c4d",
+                "reference": "29766bcaf5b12b31089cd71251f1d4d148614c4d",
                 "shasum": ""
             },
             "require": {
-                "naf/framework": "^0.2",
+                "naf/framework": "^0.2.9",
                 "php": ">=8.3"
             },
             "require-dev": {
@@ -211,22 +211,22 @@
             "description": "NAF View Plugin with simple templating.",
             "support": {
                 "issues": "https://github.com/nafphp/view/issues",
-                "source": "https://github.com/nafphp/view/tree/v0.2.3"
+                "source": "https://github.com/nafphp/view/tree/v0.2.5"
             },
-            "time": "2026-10-10T13:55:58+00:00"
+            "time": "2026-12-06T10:15:58+00:00"
         },
         {
             "name": "nyholm/psr7",
-            "version": "1.8.2",
+            "version": "1.8.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Nyholm/psr7.git",
-                "reference": "a71f2b11690f4b24d099d6b16690a90ae14fc6f3"
+                "reference": "26c1581611614447a5ff753a450390a23f3e323e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Nyholm/psr7/zipball/a71f2b11690f4b24d099d6b16690a90ae14fc6f3",
-                "reference": "a71f2b11690f4b24d099d6b16690a90ae14fc6f3",
+                "url": "https://api.github.com/repos/Nyholm/psr7/zipball/26c1581611614447a5ff753a450390a23f3e323e",
+                "reference": "26c1581611614447a5ff753a450390a23f3e323e",
                 "shasum": ""
             },
             "require": {
@@ -279,7 +279,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Nyholm/psr7/issues",
-                "source": "https://github.com/Nyholm/psr7/tree/1.8.2"
+                "source": "https://github.com/Nyholm/psr7/tree/1.8.3"
             },
             "funding": [
                 {
@@ -291,7 +291,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-09-09T07:06:30+00:00"
+            "time": "2026-11-26T08:19:16+00:00"
         },
         {
             "name": "nyholm/psr7-server",

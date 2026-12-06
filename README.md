@@ -21,16 +21,9 @@ APP_ENV=dev php -S 127.0.0.1:8000 -t public
 
 Serve only `public/`. Keep the development server on localhost.
 
-## Plugin discovery
-
-The root Composer script prepares plugin paths and boot hints when the installed framework
-provides `PluginDeclarations`. The current lock file still uses ordinary discovery. The hook
-runs on install, update and `composer dump-autoload`. Run the latter after a build that skipped
-scripts. Deploy the generated vendor directory together with the application.
-
-Path repositories and linked plugins remain live. For a direct mount over an installed
-distribution set `NAF_LIVE_PLUGINS=vendor/package` in the application's `.env.local`.
-Separate several names with commas or use `*` for fully dynamic discovery.
+Composer prepares plugin paths and boot hints on install and update. See
+[plugin discovery](https://nafphp.github.io/docs/plugins/#automatic-discovery) for live
+development mounts and builds that skip Composer scripts.
 
 ## Explore the demo
 
