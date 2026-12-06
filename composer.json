@@ -22,6 +22,7 @@
   },
   "minimum-stability": "stable",
   "scripts": {
+    "post-autoload-dump": "@php -r \"require 'vendor/autoload.php'; if (class_exists(Naf\\Support\\PluginDeclarations::class)) { Naf\\Support\\PluginDeclarations::generate(); }\"",
     "test": "python3 tests/smoke.py"
   }
 }
