@@ -56,16 +56,16 @@
         },
         {
             "name": "naf/framework",
-            "version": "v0.2.17",
+            "version": "v0.2.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nafphp/framework.git",
-                "reference": "bda7aef899278de975bf50725b3f1876b001dfc2"
+                "reference": "5d11ecb4a84b8e0297428fdcf9f87f92e7116202"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nafphp/framework/zipball/bda7aef899278de975bf50725b3f1876b001dfc2",
-                "reference": "bda7aef899278de975bf50725b3f1876b001dfc2",
+                "url": "https://api.github.com/repos/nafphp/framework/zipball/5d11ecb4a84b8e0297428fdcf9f87f92e7116202",
+                "reference": "5d11ecb4a84b8e0297428fdcf9f87f92e7116202",
                 "shasum": ""
             },
             "require": {
@@ -106,9 +106,9 @@
             "description": "NAF - the ultra-light, functional PHP framework for fast microservices and APIs.",
             "support": {
                 "issues": "https://github.com/nafphp/framework/issues",
-                "source": "https://github.com/nafphp/framework/tree/v0.2.17"
+                "source": "https://github.com/nafphp/framework/tree/v0.2.18"
             },
-            "time": "2026-12-06T20:37:21+00:00"
+            "time": "2026-12-06T21:23:13+00:00"
         },
         {
             "name": "naf/session",
