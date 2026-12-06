@@ -37,6 +37,9 @@ jobs:
       - name: Resolve the supported minimum dependencies
         if: matrix.dependencies == 'lowest'
         run: composer update --prefer-lowest --prefer-stable --no-interaction --prefer-dist
+      - name: Verify Composer prepared the bundled plugins
+        run: |
+          php -r '$plugins = require "vendor/composer/naf-plugins-v1.php"; exit(isset($plugins["naf/form"], $plugins["naf/session"], $plugins["naf/view"]) ? 0 : 1);'
       - run: composer test
 
   without-pdo:
